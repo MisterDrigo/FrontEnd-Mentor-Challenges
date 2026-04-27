@@ -1,0 +1,79 @@
+body{
+    background-color: hsl(0, 0%, 8%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
+}
+
+/* body, .cardbox{
+    min-height: 100vh;
+} */
+
+.cardbox{
+    background-color: hsl(0, 0%, 12%);
+    border-radius: 10px;
+    max-height: 450px;
+    max-width: 340px;
+    padding: 30px 30px 10px 30px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+#bottom{
+    min-width: 300px;
+    background-color: hsl(0, 0%, 20%);
+    border-radius: 5px;
+    text-align: center;         
+    
+}
+a{
+     text-decoration: none;
+}
+    article p{
+        color: white;
+        font-size: 14px;
+        margin: 12px 0;
+        padding: 10px;
+    }
+.infobox{
+    text-align: center;
+    
+}
+.infobox h1{
+    color:white;
+    font-size: 20px;
+    font-weight:400;
+    margin: 1rem 0 0 0 ;
+    
+}
+.infobox p{
+    color:hsl(75, 94%, 57%);
+    font-size: 14px;
+    font-weight: 700;
+    margin: 0.5rem 0 0 0;
+}
+p{
+    color: rgb(150, 147, 147);
+    font-size: 14px;
+    font-weight:400 ;
+}
+img{
+    border-radius: 50%;
+    width: 85px;
+}
+
+#bottom:hover{
+    transition: 0.3s;
+    background-color:hsl(75, 94%, 57%) ;
+    color:black;
+   
+}
+
+#bottom:active{
+    background-color: hsl(75, 71%, 31%);
+}
